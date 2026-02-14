@@ -1,12 +1,12 @@
 # 🤖 企業級 AI 客服系統 (LINE + Supabase + React)
 
-這是一個完整、現代化的 AI 客服解決方案。整合了 **OpenAI GPT-5/4**、**Google Gemini 3/1.5**，並具備知識庫（PDF/純文字）讀取能力與 LINE 真人客服轉接系統。
+這是一個完整、現代化的 AI 客服解決方案。整合了 **OpenAI GPT-5.2/5.1**、**Google Gemini 2.5/3**，並具備知識庫（PDF/純文字）讀取能力與 LINE 真人客服轉接系統。
 
 ---
 
 ## 🌟 功能亮點
 
-*   **頂級 AI 支援**：首創支援 GPT-5 (Responses API) 與 Gemini 3 (Thinking Level) 最新規格。
+*   **頂級 AI 支援**：支援 GPT-5.2/5.1 (Responses API) 與 Gemini 2.5 Flash/3 Flash (Thinking Level) 最新規格。
 *   **多模態知識庫**：可直接上傳產品手冊 (PDF) 或輸入文字，讓 AI 成為領域專家。
 *   **真人轉接系統**：自動偵測關鍵字，即時發送 LINE 推送通知給客服專員。
 *   **極致穩定性**：內建資料庫級去重機制，解決 LINE Webhook 重複發送導致的誤觸問題。
@@ -28,7 +28,7 @@
 #### 方案 B：一鍵自動部署 (最快)
 點擊下方按鈕，Netlify 會自動幫您 Fork 專案並連結部署：
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/scorpioliu0953/ai_customer_service)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/ChatGPT3a01/ai_customer_service)
 
 ---
 
@@ -79,13 +79,13 @@ CREATE TABLE IF NOT EXISTS public.settings (
     is_ai_enabled BOOLEAN DEFAULT true,
     active_ai TEXT DEFAULT 'gpt',
     gpt_api_key TEXT,
-    gpt_model_name TEXT DEFAULT 'gpt-4.1-mini',
+    gpt_model_name TEXT DEFAULT 'gpt-5.2',
     gpt_temperature FLOAT DEFAULT 0.7,
     gpt_max_tokens INTEGER DEFAULT 2000,
     gpt_reasoning_effort TEXT DEFAULT 'none',
     gpt_verbosity TEXT DEFAULT 'medium',
     gemini_api_key TEXT,
-    gemini_model_name TEXT DEFAULT 'gemini-pro',
+    gemini_model_name TEXT DEFAULT 'gemini-2.5-flash',
     gemini_temperature FLOAT DEFAULT 1.0,
     gemini_max_tokens INTEGER DEFAULT 2000,
     gemini_thinking_level TEXT DEFAULT 'high',
